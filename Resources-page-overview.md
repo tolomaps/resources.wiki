@@ -1,0 +1,4 @@
+Over the years, I have been collecting a list of my go-to resources for cartography and web design. I’ve never found a comprehensive list of where to go for anything from selecting colors to finding data, so I figured I should just make mine public to help you out (though it is by no means comprehensive). It's open-source, so feel free to create a pull request if you have something to add! Or if you don't feel comfortable with GitHub, [send me an email](mailto:tolomaps@gmail.com) and I can add it myself.
+
+1. [General mapping / cartography](https://github.com/tolomaps/resources/wiki/General-mapping---cartography)
+2. [Web mapping](https://github.com/tolomaps/resources/wiki/Web-mapping)
